@@ -398,8 +398,9 @@ const eur=c=>(c/10).toFixed(2);
 /* salvataggio: 10 crediti = 1,00 euro */
 const newAc=()=>({ins:0,pay:0,bets:0,wins:0,spins:0,bjb:0,bjw:0});
 function newBS(){const ix=[];while(ix.length<3){const x=Math.floor(rnd()*BCYCLE);if(!ix.includes(x))ix.push(x)}ix.sort((a,b)=>a-b);const o=[0,1,2].sort(()=>rnd()-.5);return ix.map((x,i)=>[x,o[i]])}
-let st={cr:0,wn:0,n:0,at:1+Math.floor(rnd()*CYCLE),bn:0,bs:newBS(),jw:0,jt:JP_MIN+Math.floor(rnd()*(JP_SPAN+1)),ac:newAc()}; // cr = credito inserito, wn = soldi vinti (si spendono per primi)
-try{const v=JSON.parse(localStorage.getItem('gallina-ribelle-4'));if(v&&v.cr>=0&&v.wn>=0&&v.n>=0&&v.at>=1)st={...st,...v,bs:Array.isArray(v.bs)?v.bs:st.bs,ac:{...newAc(),...v.ac}}}catch(e){}
+const newSA=(k=1,ex=[])=>{const a=new Set;while(a.size<k){const v=1+Math.floor(rnd()*CYCLE);if(!ex.includes(v))a.add(v)}return[...a]};
+let st={cr:0,wn:0,n:0,at:1+Math.floor(rnd()*CYCLE),sa:newSA(),ea:null,bn:0,bs:newBS(),jw:0,jt:JP_MIN+Math.floor(rnd()*(JP_SPAN+1)),ac:newAc()}; // cr = credito inserito, wn = soldi vinti (si spendono per primi)
+try{const v=JSON.parse(localStorage.getItem('gallina-ribelle-4'));if(v&&v.cr>=0&&v.wn>=0&&v.n>=0&&v.at>=1)st={...st,...v,bs:Array.isArray(v.bs)?v.bs:st.bs,sa:Array.isArray(v.sa)&&v.sa.length?v.sa.slice(0,1):st.sa,ea:Array.isArray(v.ea)&&v.ea.length?v.ea:null,ac:{...newAc(),...v.ac}}}catch(e){}
 const save=()=>{try{localStorage.setItem('gallina-ribelle-4',JSON.stringify(st))}catch(e){}};
 const bal=()=>st.cr+st.wn;
 const allowed=b=>b===10?bal()>=10:st.wn>=b; // bet 200 e 400 solo con i soldi vinti
@@ -459,7 +460,7 @@ const strips=[];
  const o=document.createElement('button');o.className='rcl off';o.dataset.hold=c;o.setAttribute('aria-label','Blocca il rullo '+(c+1));Object.assign(o.style,box(a,250,b-a,518));$('stage').append(o);
  const m=document.createElement('button');m.className='pbtn';m.dataset.hold=c;m.textContent='Rullo '+(c+1);$('tholds').append(m)});
 function drawHolds(){strips.forEach((s,c)=>s.parentNode.classList.toggle('held',!!held[c]));document.querySelectorAll('[data-hold]').forEach(b=>{const c=+b.dataset.hold,off=busy||!(holdOK||(autoH&&held[c]&&!b.classList.contains('rcl')));b.setAttribute('aria-pressed',!!held[c]);b.classList.toggle('off',off);b.disabled=off;if(!b.classList.contains('rcl'))b.textContent=held[c]?'BLOCCATO':(b.classList.contains('hold')?'HOLD':'Rullo '+(c+1))})}
-function toggleHold(c){if(!holdOK||busy||bal()<10)return;if(!held[c]&&held.filter(Boolean).length>=3){say('Puoi bloccare al massimo 3 rulli.');return}held[c]=held[c]?0:1;tone(held[c]?900:600,.07,.1,'square');drawHolds();say(held.some(Boolean)?`Rulli bloccati: ${held.map((h,i)=>h?i+1:'').filter(Boolean).join(', ')}. Premi START.`:'Nessun rullo bloccato.')}
+function toggleHold(c){if(busy||bal()<10||!(holdOK||autoH))return;if(autoH){autoH=false;holdOK=true}if(!held[c]&&held.filter(Boolean).length>=3){say('Puoi bloccare al massimo 3 rulli.');return}held[c]=held[c]?0:1;tone(held[c]?900:600,.07,.1,'square');drawHolds();say(held.some(Boolean)?`Rulli bloccati: ${held.map((h,i)=>h?i+1:'').filter(Boolean).join(', ')}. Premi START.`:'Nessun rullo bloccato.')}
 document.querySelectorAll('[data-hold]').forEach(b=>b.onclick=()=>toggleHold(+b.dataset.hold));
 const drawReels=()=>strips.forEach((s,c)=>{s.style.transform='';s.innerHTML=[0,1,2].map(r=>cell(grid[r*5+c])).join('')});
 const cellAt=(r,c)=>strips[c].children[r];
@@ -529,7 +530,7 @@ async function spin(){
  clearTimeout(swT);shownWin=0;busy=true;spinning=true;anims=[];clearWins();const stake=bet;spinFromWin=st.wn>=stake;charge(stake);st.ac.bets+=stake;st.ac.spins++;won=0;pts=0;lastWin=0;
   const hd=held.map(Boolean);held=[0,0,0,0,0];holdOK=false;autoH=false;
  /* l'esito e il ciclo vengono decisi e salvati subito */
- st.n++;const superNow=st.n===st.at;if(st.n>=CYCLE){st.n=0;st.at=1+Math.floor(rnd()*CYCLE)}
+ st.n++;if(!st.ea)st.ea=newSA(2+Math.floor(rnd()*2),st.sa);const superNow=st.sa.includes(st.n);let eggNow=!superNow&&st.ea.includes(st.n);if(st.n>=CYCLE){st.n=0;st.sa=newSA();st.ea=newSA(2+Math.floor(rnd()*2),st.sa)}
  say(lowered?`Bet abbassato a ${bet*10}. I rulli girano...`:(hd.some(Boolean)?'Rulli bloccati: gli altri girano...':'I rulli girano...'));ui();SFX.lever();
  const next=Array.from({length:15},()=>pick(WEIGHTS));
  hd.forEach((h,c)=>{if(h)for(let r=0;r<3;r++)next[r*5+c]=grid[r*5+c]});
@@ -539,6 +540,7 @@ async function spin(){
  if(di>=0&&!hd.some(Boolean)&&!superNow){const e=st.bs.splice(di,1)[0];const r0=rnd(),k=r0<.4?3:r0<.75?4:5;bonusPool=shuffle([...BPOOLS[e[1]]]).slice(0,k);for(let i=0;i<15;i++)if(next[i]===HEN)next[i]=noH();const cs=shuffle([0,1,2,3,4]).slice(0,k);cs.forEach(c=>{next[Math.floor(rnd()*3)*5+c]=HEN})}
  else{let hn=next.filter(x=>x===HEN).length;for(let i=0;i<15&&hn>2;i++){if(next[i]===HEN&&!hd[i%5]){next[i]=noH();hn--}}}
  if(superNow){for(let i=0;i<15;i++)if(next[i]===HEN&&!hd[i%5])next[i]=noH();for(let c=0;c<5;c++)if(!hd[c])next[10+c]=HEN}
+ if(eggNow){if(hd.some(Boolean)){const j=st.ea.indexOf(st.n);if(j>=0)st.ea[j]=st.n+1}else{for(let i=0;i<15;i++)if(next[i]===HEN)next[i]=noH();for(let c=0;c<5;c++)next[10+c]=5}}
  st.bn++;if(st.bn>=BCYCLE){st.bn=0;st.bs=st.bs.map(e=>[0,e[1]]).concat(newBS())}
  const cols=[0,1,2,3,4].filter(c=>!hd[c]);stopCount=0;stopTotal=cols.length;
  whirStart();const ticker=setInterval(SFX.tick,180);
@@ -567,7 +569,7 @@ async function spin(){
  ui();
  if(won>=MAXWIN)say('Vincita massima di 100 € raggiunta!');
  else if(lastWin>0)say($('msg').textContent+' Premi 21 per rischiare i punti.');
- else if(autoH)say(autoMsg+' Si sbloccano dopo il giro.');else if(holdOK)say($('msg').textContent+' Tocca un rullo per bloccarlo (max 3).');
+ else if(autoH)say(autoMsg+' Premi 1-5 per sbloccare solo quelli che vuoi.');else if(holdOK)say($('msg').textContent+' Tocca un rullo per bloccarlo (max 3).');
  if(bet!==b0&&won<MAXWIN)say($('msg').textContent+` Bet abbassato a ${bet*10}.`);
 }
 function fitBj(){document.querySelectorAll('#bjm .bh').forEach(h=>h.style.backgroundImage=`url(${IMG})`);const b=$('bjm').querySelector('.box'),S=$('bjm');b.style.zoom=Math.min(S.clientWidth/960,S.clientHeight/501)}
