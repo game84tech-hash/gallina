@@ -38,14 +38,15 @@ h2{font-family:var(--disp);font-weight:400;margin:0;color:var(--pink);text-shado
 .hot small{font:400 1.25cqw/1.1 var(--disp);color:#fff;letter-spacing:.05em}
 .hot.red{background:linear-gradient(#ff5a4d,#c40a1f 55%,#8e0014);border-color:#ffe08a;font-size:2.6cqw}
 .hot.green{background:linear-gradient(#6df05a,#1fa83a 55%,#0c6a22);border-color:#e6ffb8;font-size:2.6cqw;color:#fff}
-.hot.mini{font-size:1.45cqw;border-radius:1cqw}
+.hot.mini{font-size:1.45cqw;border-radius:1cqw}.hot.unl{font-size:1.55cqw;border-radius:1.6cqw;letter-spacing:0;padding:0;white-space:nowrap}
 .hot.gold{background:linear-gradient(#ffe46b,#e09a00 55%,#a86500);color:#3a0a00;border-color:#fff3b8;text-shadow:none}
 .hot.gold small{color:#5b1c00}
 .hot:hover:not(:disabled){filter:brightness(1.18)}.hot:active:not(:disabled){transform:translateY(.3cqw);filter:brightness(.9)}
 .hot:disabled{filter:grayscale(.7) brightness(.7);cursor:default}
 button:focus-visible{outline:3px solid var(--cyan)}
-#rule{position:absolute;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;background:#0d0a10;border:.5cqw solid var(--yel);transform:rotate(-4deg);font:700 1.75cqw/1.35 Arial,sans-serif;color:#fff}
+#rule{position:absolute;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;background:#0d0a10;border:.5cqw solid var(--yel);transform:rotate(-4deg);font:700 1.38cqw/1.3 Arial,sans-serif;color:#fff}
 #msg:empty{display:none}
+#vm18{position:absolute;left:calc(94.8% - 3.45cqw);top:calc(8% - 3.45cqw);z-index:4;width:6.9cqw;height:6.9cqw;border-radius:50%;background:#d6102a;border:.55cqw solid #fff;box-sizing:border-box;color:#fff;display:flex;align-items:center;justify-content:center;pointer-events:none;overflow:hidden;box-shadow:0 0 0 .2cqw #150e1f,0 0 1.2cqw #000a}#vm18 b{position:relative;z-index:1;font:400 4cqw/1 Impact,Anton,system-ui,sans-serif;letter-spacing:-.02em;text-shadow:.15cqw .15cqw 0 #5a0010}#vm18::after{content:'';position:absolute;left:-10%;right:-10%;top:50%;height:.7cqw;margin-top:-.35cqw;background:#fff;transform:rotate(-45deg);opacity:.9}#vm18 i{display:none}
 #brand{position:absolute;left:1.8%;top:1.8%;z-index:4;font:400 2.35cqw/1 'Permanent Marker','Rock Salt',Impact,sans-serif;letter-spacing:.04em;color:#ffe46b;transform:rotate(-4deg);transform-origin:left center;pointer-events:none;text-shadow:.2cqw .2cqw 0 #d4005f,-.12cqw -.12cqw 0 #150e1f,.12cqw -.12cqw 0 #150e1f,-.12cqw .12cqw 0 #150e1f,0 0 1cqw #000}#msg{position:absolute;left:50%;transform:translateX(-50%);width:max-content;max-width:68%;box-sizing:border-box;top:19.6%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;z-index:3;text-align:center;font:700 max(10px,1.65cqw)/1.25 system-ui,sans-serif;color:#fff;text-shadow:0 1px 3px #000,0 0 6px #000;background:rgba(12,8,24,.26);backdrop-filter:blur(1.5px);border-radius:2cqw;padding:.45cqw .8cqw;pointer-events:none}
 .hold{position:absolute;z-index:3;box-sizing:border-box;font:400 max(9px,1.6cqw)/1 var(--disp);letter-spacing:.06em;color:#fff;background:rgba(14,8,28,.55);border:.2cqw solid #ffffffaa;border-radius:1cqw;cursor:pointer;padding:0;text-shadow:0 1px 2px #000;animation:glowbtn 1s ease-in-out infinite alternate}
 #ptab{position:absolute;inset:0;z-index:2;pointer-events:none;container-type:normal}#ptab[hidden]{display:none}#ptab span{position:absolute;background:#08060a;color:#ffe61e;font:italic 700 2.2cqw/1 'DejaVu Sans',Verdana,sans-serif;text-align:right;padding-right:.7cqw;box-sizing:border-box;display:flex;align-items:center;justify-content:flex-end;-webkit-text-stroke:.2cqw #1e0a00;paint-order:stroke fill}
@@ -103,6 +104,8 @@ main{padding-block:0 20px}
 .dots{display:flex;gap:8px;justify-content:center}.dots i{width:10px;height:10px;border-radius:50%;background:#fff4}.dots i.on{background:var(--yel)}
 #ipage,#svip{--c1:#ff2e88;--c2:#2ee6d6;background:radial-gradient(circle at 90% 0,#ffffff18,#0000 40%),#000b;border:2px solid var(--c1);border-radius:16px;padding:14px;text-align:left;font-size:15px;line-height:1.5;min-height:300px;display:flex;flex-direction:column;gap:10px;box-shadow:0 0 22px #0009,0 0 18px color-mix(in srgb,var(--c1) 45%,transparent)}
 #ipage p,#svip p{margin:0}
+.m21s{position:relative;width:min(100%,700px);aspect-ratio:1448/770;margin:0 auto;background-repeat:no-repeat;background-size:100% auto}.m21s .m21{position:absolute;left:15.8%;top:32.5%;width:68.6%;height:67.3%;margin:0;box-sizing:border-box}.m21ban{position:absolute;left:21%;top:1.2%;width:58%;height:15%;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:4%;background:radial-gradient(ellipse at 50% 40%,#16914a,#0b4d2a 75%);border:3px solid #ffd23f;border-radius:12px;box-shadow:inset 0 0 14px #000a,0 3px 10px #000a}.m21ban i{font-style:normal;font-size:24px;color:#111;text-shadow:0 0 2px #fff6}.m21ban i.r{color:#e0182d}.m21ban span{font:400 30px/1 'Permanent Marker','Rock Salt',Impact,sans-serif;color:#ff3fa4;text-shadow:2px 2px 0 #00e5ff;animation:m21pul 1.6s ease-in-out infinite}@keyframes m21pul{50%{transform:scale(1.08)}}.m21w2{display:flex;align-items:stretch;justify-content:center;gap:0;width:100%}.m21col{position:relative;background-image:var(--art);background-repeat:no-repeat;background-size:100% auto;background-position:50% 0%;flex:1 1 auto;min-width:0;display:flex;flex-direction:column}.m21col .m21{flex:1 1 auto;margin-top:3.02%}.m21logo{position:absolute;top:8px;left:0;right:0;z-index:3;pointer-events:none;height:64px;display:flex;align-items:center;justify-content:center;font:400 54px/1 'Permanent Marker','Rock Salt',Impact,sans-serif;letter-spacing:.05em;overflow:visible}.m21logo span{display:inline-block;transform:rotate(-3deg);filter:drop-shadow(3px 3px 0 #000) drop-shadow(0 0 8px #000)}.m21logo u{text-decoration:none;-webkit-text-stroke:7px #0b0610;paint-order:stroke fill}.hh{flex:none;width:202px;height:429px;background-repeat:no-repeat;background-size:603.3% auto;background-position-y:20.8%}.hh.l{background-position-x:0%}.hh.r{background-position-x:100%}
+
 .ihead{display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:12px;background:linear-gradient(100deg,var(--c1),var(--c2));font:400 26px/1.1 var(--disp);color:#fff;text-shadow:2px 2px 0 #0007;letter-spacing:.04em}
 .ihead svg{width:34px;height:34px;flex:none}
 .icard{background:linear-gradient(#ffffff16,#ffffff06);border:1px solid #fff3;border-left:5px solid var(--c1);border-radius:12px;padding:8px 10px}
@@ -201,7 +204,8 @@ main{padding-block:0 20px}
 .acgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.acgrid>div{display:flex;flex-direction:column;gap:14px}.acct{font-size:22px}.acct td{padding:10px 14px}
 #acnew{gap:10px;align-items:center}#acnew:not([hidden]){display:flex}#acnew[hidden]{display:none}#acnew .pwin{flex:1;font-size:20px;letter-spacing:.1em}#npwm{font-weight:700;min-width:150px;text-align:left}.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
 
-.m21{background:radial-gradient(ellipse at 50% 40%,#16914a,#0b4d2a 70%);border:3px solid #ffd23f;border-radius:18px;padding:12px;box-shadow:inset 0 0 30px #000a}
+.m21{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#16914a,#0b4d2a 70%);border:3px solid #ffd23f;border-radius:0;padding:12px;box-shadow:inset 0 0 30px #000a;display:flex;align-items:center;justify-content:center}.m21in{padding-top:0;box-sizing:border-box;position:relative;z-index:1}.dr{position:absolute;inset:0;pointer-events:none}.dc{position:absolute;width:40px;height:54px;border-radius:7px;background:#fffdf6;border:2px solid #bbb;box-shadow:0 3px 7px #000a;color:#111;font:700 18px/1 Georgia,serif;padding:3px 4px;box-sizing:border-box;text-align:left;font-style:normal;opacity:.92;transform:rotate(var(--r));animation:cdrift 6s ease-in-out infinite alternate}.dc.red{color:#d4122a}.dc s{display:block;text-decoration:none;font-size:20px;line-height:1.05}
+@keyframes cdrift{0%{transform:translate(0,0) rotate(var(--r)) scale(.7)}35%{transform:translate(calc(var(--dx)*.5),calc(var(--dy)*.5)) rotate(calc(var(--r) + var(--dr)*.5)) scale(1.9)}70%{transform:translate(var(--dx),var(--dy)) rotate(calc(var(--r) + var(--dr))) scale(.9)}100%{transform:translate(calc(var(--dx)*.3),calc(var(--dy)*1.2)) rotate(calc(var(--r) + var(--dr)*1.4)) scale(1.5)}}
 .m21r{display:flex;align-items:center;gap:8px;justify-content:center;margin:6px 0}.m21w{font:400 15px var(--disp);color:#ffe46b;width:64px;text-align:right}
 .mc{width:46px;height:64px;border-radius:6px;background:#fff;color:#111;font:700 22px/1 system-ui,sans-serif;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 3px 6px #000a;animation:deal .6s both}
 .mc s{text-decoration:none;font-size:20px}.mc.red{color:#d9102c}.mc.back{background:repeating-linear-gradient(45deg,#d9102c 0 6px,#8e0014 6px 12px);border:3px solid #fff;box-sizing:border-box}
@@ -258,7 +262,7 @@ button,.hot,.hold,.rcl{touch-action:manipulation;-webkit-user-select:none;user-s
 #jp .jhen.l{left:1.5cqw;transform-origin:50% 100%}#jp .jhen.r{right:1.5cqw;transform:scaleX(-1);animation-name:jhdr}
 #jp .jpt{left:0;right:0;top:5cqw;text-align:center;font:400 12cqw/1 'Permanent Marker','Rock Salt',Impact,sans-serif;color:#ffe46b;text-shadow:.6cqw .6cqw 0 #ff2e88,-.3cqw -.3cqw 0 #2ee6d6,0 0 4cqw #ffd23f;z-index:3;animation:jpg .6s steps(2) infinite}
 #jp .jpa{left:0;right:0;top:22cqw;text-align:center;font:400 19cqw/1 var(--disp);color:#fff;text-shadow:.6cqw .6cqw 0 #2ee6d6,1cqw 1cqw 0 #150e1f,0 0 4cqw #fff;z-index:3;animation:jpf .45s ease-in-out infinite alternate}
-#jp .jpp{left:50%;bottom:6cqw;transform:translateX(-50%) rotate(-2deg);white-space:nowrap;font:700 3.8cqw/1 system-ui,sans-serif;color:#fff;background:#000c;border:.35cqw solid #ffd23f;padding:1cqw 2.6cqw;z-index:3;box-shadow:.6cqw .6cqw 0 #ff2e88}
+#jp .jpp{left:50%;bottom:6cqw;transform:translateX(-50%) rotate(-2deg);white-space:nowrap;font:700 4cqw/1 system-ui,sans-serif;color:#fff;background:#000c;border:.35cqw solid #ffd23f;padding:1cqw 2.6cqw;z-index:3;box-shadow:.6cqw .6cqw 0 #ff2e88}
 #jp .jtape{left:-4cqw;right:-4cqw;height:5cqw;background:repeating-linear-gradient(-45deg,#ffd23f 0 2.2cqw,#150e1f 2.2cqw 4.4cqw);z-index:1;opacity:.95}
 #jp .jtape.t{top:1.4cqw;transform:rotate(-1.5deg)}#jp .jtape.b{bottom:1.4cqw;transform:rotate(1.2deg)}
 #jp .jbolt{top:12cqw;width:9cqw;z-index:1;filter:drop-shadow(0 0 1.4cqw #2ee6d6);animation:jbl .35s steps(2) infinite}#jp .jbolt.l{left:29cqw}#jp .jbolt.r{right:29cqw;animation-delay:-.17s}
@@ -271,14 +275,35 @@ button,.hot,.hold,.rcl{touch-action:manipulation;-webkit-user-select:none;user-s
 @keyframes jpf{from{transform:scale(.95)}to{transform:scale(1.07)}}
 
 /* gioco del 21: dentro lo stage, centrato, una sola schermata */
-#bjm{position:absolute;inset:0;z-index:36;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:0}#bjm[hidden]{display:none}
-#bjm .box{width:960px;height:720px;max-width:none;flex:none;margin:0;box-sizing:border-box;padding:10px 40px 16px;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto 1fr auto;column-gap:16px;row-gap:10px;text-align:center}
-#bjm h2{grid-column:1/4;font-size:42px}
-#bjm #bjinfo{grid-column:1/4;grid-row:2;font-size:20px;padding:6px}
-#bjm .table{grid-column:1/4;grid-row:3;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;min-height:0;padding:8px 12px}
-#bjm .row2{display:contents}#bjm #bjmin{grid-column:1}#bjm #bjplus{grid-column:2}#bjm #bjmin,#bjm #bjplus,#bjm #bjgo{display:none}#bjm.pick #bjmin,#bjm.pick #bjplus{display:block}#bjm.pick #hit,#bjm.pick #stand{display:none}#bjm #bjgo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;font-size:44px;padding:20px 60px}#bjm.pick #bjgo{display:block}
-#bjm .bjbtn{grid-row:4;font-size:30px;padding:16px}
-#bjm #hit{grid-column:1}#bjm #stand{grid-column:2}#bjm #bjx{grid-column:3}
+#bjm{position:absolute;z-index:36;display:block;overflow:hidden;padding:0;border-radius:1.2cqw;box-shadow:inset 0 0 2cqw #000c}#bjm[hidden]{display:none}
+#bjm .box{position:relative;width:960px;height:501px;max-width:none;margin:0;box-sizing:border-box;padding:12px;display:grid;grid-template-columns:1fr;grid-template-rows:auto 1fr;column-gap:0;row-gap:8px;text-align:center;transform-origin:0 0}
+#bjm h2{display:none}
+#bjm #bjinfo{grid-column:1;grid-row:1;font-size:21px;padding:6px 14px;line-height:1.15}
+#bjm .table{grid-column:1;grid-row:2;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;min-height:0;padding:8px 12px}
+
+
+#bjm #bjgo{display:none}#bjb #bjmin,#bjb #bjplus{display:none}#bjm.pick~#bjb #bjmin,#bjm.pick~#bjb #bjplus{display:block}#bjm.pick~#bjb #hit,#bjm.pick~#bjb #stand{display:none}
+#bjm #bjgo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;font-size:44px;padding:18px 54px}#bjm.pick #bjgo{display:block}
+#bjm .bh,#bjm .bjown{display:none}
+#bjt,#bjb{position:absolute;z-index:37;display:none;box-sizing:border-box;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,#14a85c,#07582f 60%,#03200f);border:.35cqw solid #ffd23f;border-radius:1.4cqw;box-shadow:inset 0 0 2cqw #000c,0 0 1.6cqw #000a;overflow:hidden}
+#bjm:not([hidden])~#bjt{display:flex}#bjm:not([hidden])~#bjb{display:flex}
+#bjt{left:19.4%;top:.9%;width:61.2%;height:11.4%;align-items:center;justify-content:center;gap:2.4cqw}
+#bjt b{white-space:nowrap;font:400 4.4cqw/1 'Permanent Marker','Rock Salt',Impact,sans-serif;color:#ff2e88;text-shadow:.3cqw .3cqw 0 #2ee6d6,0 0 1.4cqw #ff2e88aa;letter-spacing:.04em;animation:b21p 1.4s ease-in-out infinite alternate}
+@keyframes b21p{from{transform:scale(1) rotate(-1.5deg)}to{transform:scale(1.07) rotate(1.5deg)}}
+.bs{font-size:5cqw;line-height:1;color:#111;text-shadow:0 0 .8cqw #fff8;animation:bsj .9s ease-in-out infinite alternate}.bs.r{color:#e5142e}.bs:nth-of-type(2n){animation-delay:-.45s}
+@keyframes bsj{from{transform:translateY(.5cqw) rotate(-12deg)}to{transform:translateY(-.8cqw) rotate(12deg)}}
+#bjb{left:1.6%;top:71.2%;width:96.8%;height:17.8%;align-items:center;justify-content:space-between;padding:0 3cqw}
+#bjb .fan{position:relative;width:24cqw;height:100%;flex:none}
+#bjb .pc{position:absolute;left:calc(50% - 4.2cqw);bottom:-1.4cqw;width:8.4cqw;height:12.4cqw;border-radius:1cqw;background:#fffdf6;border:.2cqw solid #bbb;box-shadow:0 .4cqw 1cqw #0008;color:#111;font:700 3.3cqw/1 Georgia,serif;padding:.7cqw;box-sizing:border-box;text-align:left;font-style:normal;transform-origin:50% 120%;transform:rotate(var(--r));animation:fanw 1.6s ease-in-out infinite alternate;animation-delay:var(--d)}
+#bjb .pc.red{color:#d4122a}#bjb .pc s{display:block;text-decoration:none;font-size:3.6cqw;line-height:1.1}
+@keyframes fanw{from{transform:rotate(var(--r)) translateY(0)}to{transform:rotate(calc(var(--r) * 1.18)) translateY(-1cqw)}}
+#bjb .bbt{display:flex;gap:1.6cqw;pointer-events:auto;flex:none;align-items:center}#bjb .bjbtn{font-size:3.3cqw;padding:1.1cqw 0;width:15.5cqw;border-width:.3cqw;border-radius:1.4cqw;box-shadow:0 .5cqw 0 #0009;line-height:1.1}#bjb .bjbtn#bjmin,#bjb .bjbtn#bjplus{font-size:2.6cqw}
+#bjb .b21{font:400 9cqw/1 'Permanent Marker','Rock Salt',Impact,sans-serif;color:#ffd23f;text-shadow:.4cqw .4cqw 0 #d4005f,0 0 2cqw #ffd23f99;animation:b21p 1.1s ease-in-out infinite alternate}
+
+#bjb .ch{position:absolute;width:6.2cqw;height:6.2cqw;border-radius:50%;border:.7cqw dashed #fff;box-shadow:0 .3cqw .6cqw #0009,inset 0 0 0 .5cqw #0004;animation:chs 2.2s ease-in-out infinite alternate}
+#bjb .c1{background:#d4122a;left:1cqw;top:3.6cqw}#bjb .c2{background:#1d62e8;left:6cqw;top:1cqw;animation-delay:-.5s}#bjb .c3{background:#1b9b3f;left:5cqw;top:7.6cqw;animation-delay:-1s}#bjb .c4{background:#111;left:9.4cqw;top:5cqw;animation-delay:-1.5s}
+@keyframes chs{from{transform:translateY(0) rotate(0)}to{transform:translateY(-.9cqw) rotate(25deg)}}
+#vm18{z-index:38}
 
 #bjm .card3d{width:98px;height:140px;margin-left:-24px;perspective:900px}
 #bjm .hand{min-height:144px;padding:0}
@@ -301,25 +326,25 @@ button,.hot,.hold,.rcl{touch-action:manipulation;-webkit-user-select:none;user-s
 <main>
 <div id="stage"><img id="art" alt="Gallina Ribelle: tabella vincite sotto i rulli">
 <output class="disp" id="dW" aria-label="Vincite" style="left:22.928%;top:6.169%;width:11.050%;height:3.499%"></output><output class="disp" id="dP" aria-label="Punti bonus" style="left:37.086%;top:6.169%;width:10.912%;height:3.499%"></output><output class="disp" id="dB" aria-label="Puntata" style="left:51.727%;top:6.169%;width:10.083%;height:3.499%"></output><output class="disp" id="dC" aria-label="Coin" style="left:65.331%;top:6.169%;width:10.497%;height:3.499%"></output>
-<div id="rule" style="left:80.663%;top:75.322%;width:18.232%;height:13.812%">Galline su 5 rulli:<br>scegli l'uovo bonus<br>Il lupo è il jolly</div>
+<div id="rule" style="left:80.663%;top:75.322%;width:18.232%;height:13.812%">3, 4 o 5 galline:<br>scegli l'uovo bonus.<br>5 galline sull'ultima fila:<br>SUPERBONUS!<br>Il lupo è il jolly.</div>
 <svg id="lines" viewBox="229 250 993 518" preserveAspectRatio="none" style="left:15.815%;top:23.020%;width:68.577%;height:47.698%"></svg>
 <div id="msg" aria-live="polite">Inserisci 2 € e premi START.</div>
-<div id="brand" aria-label="GAME84TECH">GAME84TECH</div><div id="svwin" hidden style="left:15.815%;top:23.020%;width:68.577%;height:47.698%"></div><div id="infom" hidden role="dialog" aria-modal="true" aria-label="Informazioni"><div class="box"><h2>REGOLE DI GIOCO</h2><div id="ipage"></div><div class="dots" id="dots"></div><div class="own-s">GAME84TECH · gioco di proprietà di GAME84TECH</div><div class="row2"><button class="pbtn" id="inext">INFO ›</button><button class="pbtn red" id="iclose">Chiudi</button></div></div></div>
+<div id="brand" aria-label="GAME84TECH">GAME84TECH</div><div id="vm18" role="img" aria-label="Vietato ai minori di 18 anni"><b>18</b><i>VIETATO<br>AI MINORI</i></div><div id="svwin" hidden style="left:15.815%;top:23.020%;width:68.577%;height:47.698%"></div><div id="infom" hidden role="dialog" aria-modal="true" aria-label="Informazioni"><div class="box"><h2>REGOLE DI GIOCO</h2><div id="ipage"></div><div class="dots" id="dots"></div><div class="own-s">GAME84TECH · gioco di proprietà di GAME84TECH</div><div class="row2"><button class="pbtn" id="inext">INFO ›</button><button class="pbtn red" id="iclose">Chiudi</button></div></div></div>
 <div id="screen" hidden role="dialog" aria-modal="true" aria-labelledby="title"><div class="rays"></div><div class="box"><h2 id="title"></h2><div id="mascot"></div><div id="einfo" aria-live="polite"></div><div id="nest"></div><button class="pbtn gold" id="close" hidden>Torna ai rulli</button></div></div>
 <div id="acm" hidden role="dialog" aria-modal="true" aria-label="Contabilità"><div class="box"><h2>CONTABILITÀ</h2><div id="acbody"></div><div id="acnew" hidden><input class="pwin" id="npw" type="password" autocomplete="off" placeholder="nuova password" aria-label="Nuova password"><button class="pbtn gold" id="npwok">Salva password</button><span id="npwm"></span></div><div class="row3"><button class="pbtn" id="acpw">Cambia password</button><button class="pbtn" id="acreset">Azzera contabilità</button><button class="pbtn red" id="acx">Chiudi</button></div></div></div>
-<div id="bjm" class="modal" hidden role="dialog" aria-modal="true" aria-label="Gioco del 21"><span class="float" style="left:6%;top:12%">♠</span><span class="float" style="left:86%;top:20%;animation-delay:-3s">♥</span><span class="float" style="left:10%;top:70%;animation-delay:-5s">♦</span><span class="float" style="left:84%;top:74%;animation-delay:-2s">♣</span>
-<div class="box" style="position:relative"><div class="bjown">GAME84TECH</div><h2>GIOCO DEL 21</h2><div id="bjinfo" style="font-weight:700;background:#000a;border-radius:10px;padding:8px" aria-live="polite"></div>
+<div id="bjm" class="modal" style="left:15.815%;top:23.020%;width:68.577%;height:47.698%" hidden role="dialog" aria-modal="true" aria-label="Gioco del 21"><span class="float" style="left:6%;top:12%">♠</span><span class="float" style="left:86%;top:20%;animation-delay:-3s">♥</span><span class="float" style="left:10%;top:70%;animation-delay:-5s">♦</span><span class="float" style="left:84%;top:74%;animation-delay:-2s">♣</span>
+<div class="box" style="position:relative"><div class="bjown">GAME84TECH</div><div class="bh l"></div><div class="bh r"></div><h2>GIOCO DEL 21</h2><div id="bjinfo" style="font-weight:700;background:#000a;border-radius:10px;padding:8px" aria-live="polite"></div>
 <div class="table" id="bjtable"><div class="seat"><div class="avatar"><img id="bjav" alt=""></div><span class="who">BANCO</span><span class="badge" id="dt">0</span></div><div class="hand" id="dh"></div>
 <div class="banner" id="bjban"></div><button class="bjbtn g" id="bjgo">GIOCA</button><div class="chips" id="bjchips"></div>
 <div class="hand" id="ph"></div><div class="seat"><span class="who">TU</span><span class="badge" id="pt">0</span></div></div>
-<div class="row2"><button class="bjbtn g" id="hit">CARTA</button><button class="bjbtn o" id="stand">STAI</button></div><button class="bjbtn r" id="bjx">Esci</button><button class="bjbtn o" id="bjmin">− PUNTATA</button><button class="bjbtn o" id="bjplus">+ PUNTATA</button></div></div>
+</div></div>
 <div id="jp" hidden aria-live="polite"></div><div id="svfull" hidden></div>
-<div id="svinfo" hidden aria-hidden="true"><div id="svbox"><h2>REGOLE DI GIOCO</h2><div id="svip"></div><div class="dots" id="svdots"></div><div class="own-s">GAME84TECH · gioco di proprietà di GAME84TECH</div></div></div>
-<button class="hot " data-act="stop" style="left:3.591%;top:91.436%;width:9.807%;height:6.630%">STOP<small>PAYOUT</small></button><button class="hot " data-act="info" style="left:16.298%;top:91.436%;width:9.392%;height:6.630%">INFO</button><button class="hot " data-act="bj" style="left:28.453%;top:91.436%;width:9.807%;height:6.630%">21</button><button class="hot vol" data-act="vol" style="left:39.088%;top:91.436%;width:4.834%;height:6.630%"></button><button class="hot gold" data-act="coin" style="left:45.580%;top:91.436%;width:9.392%;height:6.630%">INSERISCI<small>2 €</small></button><button class="hot " data-act="bet" style="left:76.796%;top:91.713%;width:9.254%;height:6.262%">BET 100<small>5 LINEE</small></button><button class="hot red mini" data-act="test" style="left:63.674%;top:93.002%;width:5.249%;height:3.315%">TEST</button><button class="hot green" data-act="spin" style="left:87.224%;top:91.713%;width:9.254%;height:6.262%">START</button></div>
+<div id="bjt" aria-hidden="true"><span class="bs">♠</span><span class="bs r">♥</span><b>GIOCO DEL 21</b><span class="bs">♦</span><span class="bs r">♣</span></div><div id="bjb"><div class="fan"><i class="pc" style="--r:-26deg;--d:0s">A<s>♠</s></i><i class="pc red" style="--r:-13deg;--d:.15s">K<s>♥</s></i><i class="pc" style="--r:0deg;--d:.3s">Q<s>♣</s></i><i class="pc red" style="--r:13deg;--d:.45s">J<s>♦</s></i><i class="pc" style="--r:26deg;--d:.6s">10<s>♠</s></i></div><div class="bbt"><button class="bjbtn g" id="hit">CARTA</button><button class="bjbtn o" id="stand">STAI</button><button class="bjbtn o" id="bjmin">− PUNTATA</button><button class="bjbtn o" id="bjplus">+ PUNTATA</button><button class="bjbtn r" id="bjx">Esci</button></div><div class="b21">21</div></div><div id="svinfo" hidden aria-hidden="true"><div id="svbox"><h2>REGOLE DI GIOCO</h2><div id="svip"></div><div class="dots" id="svdots"></div><div class="own-s">GAME84TECH · gioco di proprietà di GAME84TECH</div></div></div>
+<div id="barfix" style="position:absolute;pointer-events:none;background:url(data:image/jpeg;base64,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) 0 0/100% 100% no-repeat;left:2.486%;top:90.700%;width:37.293%;height:8.564%"></div><button class="hot " data-act="stop" style="left:3.591%;top:91.436%;width:9.807%;height:6.630%">STOP<small>PAYOUT</small></button><button class="hot mini unl" data-act="unlock" style="left:14.227%;top:91.436%;width:6.215%;height:6.630%">SBLOCCO</button><button class="hot " data-act="info" style="left:21.271%;top:91.436%;width:9.392%;height:6.630%">INFO</button><button class="hot " data-act="bj" style="left:31.492%;top:91.436%;width:4.834%;height:6.630%">21</button><button class="hot gold" data-act="coin" style="left:37.155%;top:91.436%;width:9.392%;height:6.630%">INSERISCI<small>2 €</small></button><button class="hot vol" data-act="vol" style="left:47.376%;top:91.436%;width:4.834%;height:6.630%"></button><button class="hot " data-act="bet" style="left:76.796%;top:91.713%;width:9.254%;height:6.262%">BET 100<small>5 LINEE</small></button><button class="hot red mini" data-act="test" style="left:63.674%;top:93.002%;width:5.249%;height:3.315%">TEST</button><button class="hot green" data-act="spin" style="left:87.224%;top:91.713%;width:9.254%;height:6.262%">START</button></div>
 <div class="under">
 <div id="touch"><div class="g3"><button class="pbtn" data-act="stop">STOP<br>PAYOUT</button><button class="pbtn" data-act="info">INFO</button><button class="pbtn" data-act="bj">21</button></div>
 <div class="g2"><button class="pbtn gold" data-act="coin">INSERISCI 2 €</button><button class="pbtn" data-act="bet" id="tbet">BET 100</button></div>
-<div class="tl">BLOCCA RULLI (dopo un giro senza vincita)</div><div class="g5" id="tholds"></div><button class="pbtn green" data-act="spin">START</button></div>
+<div class="tl">BLOCCA RULLI (dopo un giro senza vincita) <button class="pbtn" data-act="unlock" style="font-size:13px;padding:4px 10px;margin-left:8px">SBLOCCO</button></div><div class="g5" id="tholds"></div><button class="pbtn green" data-act="spin">START</button></div>
 <div class="g3"><button id="demo">Prova il superbonus</button><button id="snd">Suono: acceso</button><button id="testbtn2" style="background:#a50f1f;color:#fff">TEST</button></div><div id="cyc"></div>
 <div>Vincita massima per partita: 100 €. Payout teorico 75% sul lungo periodo (gioco 21 escluso). È un gioco di fortuna con soli crediti virtuali: niente soldi veri e niente premi. 100 crediti = 1,00 €.</div>
 </div></main>
@@ -434,7 +459,7 @@ const strips=[];
  const o=document.createElement('button');o.className='rcl off';o.dataset.hold=c;o.setAttribute('aria-label','Blocca il rullo '+(c+1));Object.assign(o.style,box(a,250,b-a,518));$('stage').append(o);
  const m=document.createElement('button');m.className='pbtn';m.dataset.hold=c;m.textContent='Rullo '+(c+1);$('tholds').append(m)});
 function drawHolds(){strips.forEach((s,c)=>s.parentNode.classList.toggle('held',!!held[c]));document.querySelectorAll('[data-hold]').forEach(b=>{const c=+b.dataset.hold,off=busy||!(holdOK||(autoH&&held[c]&&!b.classList.contains('rcl')));b.setAttribute('aria-pressed',!!held[c]);b.classList.toggle('off',off);b.disabled=off;if(!b.classList.contains('rcl'))b.textContent=held[c]?'BLOCCATO':(b.classList.contains('hold')?'HOLD':'Rullo '+(c+1))})}
-function toggleHold(c){if(!holdOK||busy)return;if(!held[c]&&held.filter(Boolean).length>=3){say('Puoi bloccare al massimo 3 rulli.');return}held[c]=held[c]?0:1;tone(held[c]?900:600,.07,.1,'square');drawHolds();say(held.some(Boolean)?`Rulli bloccati: ${held.map((h,i)=>h?i+1:'').filter(Boolean).join(', ')}. Premi START.`:'Nessun rullo bloccato.')}
+function toggleHold(c){if(!holdOK||busy||bal()<10)return;if(!held[c]&&held.filter(Boolean).length>=3){say('Puoi bloccare al massimo 3 rulli.');return}held[c]=held[c]?0:1;tone(held[c]?900:600,.07,.1,'square');drawHolds();say(held.some(Boolean)?`Rulli bloccati: ${held.map((h,i)=>h?i+1:'').filter(Boolean).join(', ')}. Premi START.`:'Nessun rullo bloccato.')}
 document.querySelectorAll('[data-hold]').forEach(b=>b.onclick=()=>toggleHold(+b.dataset.hold));
 const drawReels=()=>strips.forEach((s,c)=>{s.style.transform='';s.innerHTML=[0,1,2].map(r=>cell(grid[r*5+c])).join('')});
 const cellAt=(r,c)=>strips[c].children[r];
@@ -473,12 +498,13 @@ function coins(n){if(matchMedia('(prefers-reduced-motion:reduce)').matches)retur
 
 let shownWin=0,swT=0;const fit=(el,txt)=>{el.textContent=txt;el.style.fontSize=txt.length>8?'1.9cqw':txt.length>6?'2.4cqw':''};
 function ui(){
+ if(!busy&&bal()<10&&(held.some(Boolean)||holdOK||autoH)){held=[0,0,0,0,0];holdOK=false;autoH=false}
  if(!busy)fixBet();fit($('dW'),shownWin>0?eur(shownWin).replace('.',''):'');{const pv=Math.max(0,st.wn-shownWin);fit($('dP'),pv>0?eur(pv).replace('.',''):'')};fit($('dB'),String(bet*10));fit($('dC'),st.cr>0?eur(st.cr).replace('.',''):'');
  const idle=!busy;
  document.querySelectorAll('[data-act=spin]').forEach(b=>b.disabled=!idle);
  document.querySelectorAll('[data-act=bet]').forEach(b=>{b.disabled=!idle;b.innerHTML=`BET ${bet*10}<small>${MODES[bet]} LINEE</small>`});
  document.querySelectorAll('[data-act=coin],[data-act=test]').forEach(b=>b.disabled=!idle);
- document.querySelectorAll('[data-act=bj]').forEach(b=>{const ok=idle&&lastWin>0&&lastWin<MAXWIN;b.disabled=!ok;b.classList.toggle('ready',ok)});
+ document.querySelectorAll('[data-act=bj]').forEach(b=>{const ok=idle&&st.wn>=10;b.disabled=!ok;b.classList.toggle('ready',ok)});
  document.querySelectorAll('[data-act=stop]').forEach(b=>{b.innerHTML=busy&&spinning?'STOP':'STOP<small>PAYOUT</small>';b.disabled=busy&&!spinning});
  $('tbet').textContent=`BET ${bet*10} (${MODES[bet]} linee)`;$('ptab').hidden=bet!==40;
  $('demo').disabled=!idle;drawHolds();
@@ -490,7 +516,8 @@ const say=t=>$('msg').textContent=t;
 function nextBet(){const k=[10,20,40],i=k.indexOf(bet);let b=bet;for(let j=1;j<=3;j++){const c=k[(i+j)%3];if(allowed(c)){b=c;break}}
  if(b===bet){say('BET 200 e 400 si sbloccano solo con i soldi vinti.');tone(300,.1,.1,'square');return}
  bet=b;clearWins();for(let i=0;i<MODES[bet];i++)drawLine(i);clearTimeout(lineT);lineT=setTimeout(()=>{if(!busy)clearWins()},2800);tone(700,.08,.1,'square');say(`Bet ${bet*10}: ${MODES[bet]} linee`+(bet===40?', premi doppi!':'.'));ui()}
-function insertCoin(){if(st.cr>=20){say('Massimo 2 € per volta: prima gioca il credito.');tone(300,.1,.1,'square');return}const add=20-st.cr;st.cr+=add;st.ac.ins+=add;SFX.insert();say(`Inseriti ${eur(add)} €.`);ui()}
+function insertCoin(){if(st.cr>=10){say('Puoi inserire altri 2 € solo a credito finito: prima gioca il credito.');tone(300,.1,.1,'square');return}const add=20;st.cr+=add;st.ac.ins+=add;SFX.insert();say(`Inseriti ${eur(add)} €.`);ui()}
+let spinFromWin=false;
 async function spin(){
  if(busy)return;
  let lowered=false;
@@ -499,7 +526,7 @@ async function spin(){
   if(!ok.length){say('Credito insufficiente: inserisci 2 €.');return}
   bet=ok[0];lowered=true;
  }
- clearTimeout(swT);shownWin=0;busy=true;spinning=true;anims=[];clearWins();const stake=bet;charge(stake);st.ac.bets+=stake;st.ac.spins++;won=0;pts=0;lastWin=0;
+ clearTimeout(swT);shownWin=0;busy=true;spinning=true;anims=[];clearWins();const stake=bet;spinFromWin=st.wn>=stake;charge(stake);st.ac.bets+=stake;st.ac.spins++;won=0;pts=0;lastWin=0;
   const hd=held.map(Boolean);held=[0,0,0,0,0];holdOK=false;autoH=false;
  /* l'esito e il ciclo vengono decisi e salvati subito */
  st.n++;const superNow=st.n===st.at;if(st.n>=CYCLE){st.n=0;st.at=1+Math.floor(rnd()*CYCLE)}
@@ -509,8 +536,9 @@ async function spin(){
  /* bonus uova programmato: 3 per ciclo; negli altri giri al massimo 2 galline */
  let bonusPool=null;const noH=()=>{let v;do{v=pick(WEIGHTS)}while(v===HEN);return v};
  const di=st.bs.findIndex(e=>e[0]<=st.bn);
- if(di>=0&&!hd.some(Boolean)){const e=st.bs.splice(di,1)[0];bonusPool=BPOOLS[e[1]];for(let i=0;i<15;i++)if(next[i]===HEN)next[i]=noH();for(let c=0;c<5;c++)next[Math.floor(rnd()*3)*5+c]=HEN}
+ if(di>=0&&!hd.some(Boolean)&&!superNow){const e=st.bs.splice(di,1)[0];const r0=rnd(),k=r0<.4?3:r0<.75?4:5;bonusPool=shuffle([...BPOOLS[e[1]]]).slice(0,k);for(let i=0;i<15;i++)if(next[i]===HEN)next[i]=noH();const cs=shuffle([0,1,2,3,4]).slice(0,k);cs.forEach(c=>{next[Math.floor(rnd()*3)*5+c]=HEN})}
  else{let hn=next.filter(x=>x===HEN).length;for(let i=0;i<15&&hn>2;i++){if(next[i]===HEN&&!hd[i%5]){next[i]=noH();hn--}}}
+ if(superNow){for(let i=0;i<15;i++)if(next[i]===HEN&&!hd[i%5])next[i]=noH();for(let c=0;c<5;c++)if(!hd[c])next[10+c]=HEN}
  st.bn++;if(st.bn>=BCYCLE){st.bn=0;st.bs=st.bs.map(e=>[0,e[1]]).concat(newBS())}
  const cols=[0,1,2,3,4].filter(c=>!hd[c]);stopCount=0;stopTotal=cols.length;
  whirStart();const ticker=setInterval(SFX.tick,180);
@@ -523,11 +551,11 @@ async function spin(){
  else say('Niente. Riprova.');
  const hens=grid.filter(s=>s===HEN).length;
  ui();
- if(hens>=3){bonusSeen=true;clearWins();strips.forEach(s=>[...s.children].forEach(c=>c.classList.add(c.classList.contains('s7')?'win':'dim')));say(`${hens} galline: BONUS UOVA!`);SFX.cluck(won?1:0);await wait(won?2600:1700);const v=await eggGame(false,stake,true,Math.min(hens,5),MAXWIN-won,bonusPool);pts+=v;won+=v;say(`Bonus uova: ${eur(v)} €. Totale giro: ${eur(won)} €.`);ui()}
- if(superNow){bonusSeen=true;await wait(900);const v=await eggGame(true,stake,true,9,MAXWIN-won);pts+=v;won+=v;say(`SUPERBONUS: ${eur(v)} €! Totale giro: ${eur(won)} €.`)}
+ if(hens>=3&&!superNow){bonusSeen=true;clearWins();strips.forEach(s=>[...s.children].forEach(c=>c.classList.add(c.classList.contains('s7')?'win':'dim')));say(`${hens} galline: BONUS UOVA!`);SFX.cluck(won?1:0);await wait(won?2600:1700);const v=await eggGame(false,stake,true,Math.min(hens,5),MAXWIN-won,bonusPool);pts+=v;won+=v;say(`Bonus uova: ${eur(v)} €. Totale giro: ${eur(won)} €.`);ui()}
+ if(superNow){bonusSeen=true;clearWins();strips.forEach(s=>[...s.children].forEach(c=>c.classList.add(c.classList.contains('s7')?'win':'dim')));say('5 GALLINE: SUPERBONUS!');SFX.cluck(1);await wait(2600);const v=await eggGame(true,stake,true,9,MAXWIN-won);pts+=v;won+=v;say(`SUPERBONUS: ${eur(v)} €! Totale giro: ${eur(won)} €.`)}
  st.jw+=stake;
  if(st.jw>=st.jt){st.jw=0;st.jt=JP_MIN+Math.floor(rnd()*(JP_SPAN+1));if(won<MAXWIN){const d=MAXWIN-won;st.wn+=d;st.ac.wins+=d;won=MAXWIN}}
- if(won>=MAXWIN){await jackpotShow();won=0}
+ if(won>=MAXWIN||st.wn>=MAXWIN){await jackpotShow();won=0}
  lastWin=won;shownWin=Math.min(won,st.wn);clearTimeout(swT);if(shownWin>0)swT=setTimeout(()=>{shownWin=0;ui()},2600);busy=false;const b0=bet;fixBet();holdOK=won===0&&!hd.some(Boolean);
  /* blocco automatico: due galline o coppie sulle linee, se il credito permette un altro giro */
  let autoMsg='';
@@ -538,27 +566,30 @@ async function spin(){
   if(cs.size&&cs.size<=3){cs.forEach(c=>held[c]=1);autoH=true;holdOK=false}}
  ui();
  if(won>=MAXWIN)say('Vincita massima di 100 € raggiunta!');
- else if(lastWin>0)say($('msg').textContent+' Premi 21 per rischiare.');
+ else if(lastWin>0)say($('msg').textContent+' Premi 21 per rischiare i punti.');
  else if(autoH)say(autoMsg+' Si sbloccano dopo il giro.');else if(holdOK)say($('msg').textContent+' Tocca un rullo per bloccarlo (max 3).');
  if(bet!==b0&&won<MAXWIN)say($('msg').textContent+` Bet abbassato a ${bet*10}.`);
 }
-function fitBj(){const b=$('bjm').querySelector('.box'),S=$('stage');b.style.zoom=Math.min(S.clientWidth/960,S.clientHeight/720)}
+function fitBj(){document.querySelectorAll('#bjm .bh').forEach(h=>h.style.backgroundImage=`url(${IMG})`);const b=$('bjm').querySelector('.box'),S=$('bjm');b.style.zoom=Math.min(S.clientWidth/960,S.clientHeight/501)}
 function jpInit(el){if(el.dataset.b)return;el.dataset.b=1;const bolt='<svg viewBox="0 0 40 80"><path d="M24 0L4 44h14L10 80L38 30H23L32 0Z" fill="#ffe46b" stroke="#150e1f" stroke-width="3" stroke-linejoin="round"/></svg>';
  let eg='';for(let i=0;i<16;i++)eg+=`<div class="jegg" style="left:${(i*6.3+Math.random()*3).toFixed(1)}cqw;animation-duration:${(2.4+Math.random()*2).toFixed(2)}s;animation-delay:-${(Math.random()*4).toFixed(2)}s">${EGGSVG('gG')}</div>`;
- el.innerHTML=`<div class="jrays"></div><div class="jtape t"></div><div class="jtape b"></div>${eg}<div class="jh2 l" style="background-image:url(${IMG})"></div><div class="jh2 r" style="background-image:url(${IMG})"></div><div class="jbolt l">${bolt}</div><div class="jbolt r">${bolt}</div><div class="jpt">JACKPOT</div><div class="jpa">100 €</div><div class="jpp">Pagati: <b id="jpn">0.00 €</b></div>`}
+ el.innerHTML=`<div class="jrays"></div><div class="jtape t"></div><div class="jtape b"></div>${eg}<div class="jh2 l" style="background-image:url(${IMG})"></div><div class="jh2 r" style="background-image:url(${IMG})"></div><div class="jbolt l">${bolt}</div><div class="jbolt r">${bolt}</div><div class="jpt">JACKPOT</div><div class="jpa">100 €</div><div class="jpp"><span>PUNTI: <b id="jpq">0.00 €</b></span> <span class="jps">▶</span> <span>EROGATI: <b id="jpn">0.00 €</b></span></div>`}
 async function jackpotShow(){
  const amt=Math.min(MAXWIN,st.wn),el=$('jp');let left=amt;shownWin=amt;clearTimeout(swT);
  jpInit(el);
-  $('jpn').textContent='0.00 €';el.hidden=false;ui();SFX.win(true);const steps=Math.ceil(amt/20),ms=6000/steps;
- for(let i=0;i<steps;i++){const d=Math.min(20,left);left-=d;st.wn-=d;st.ac.pay+=d;shownWin=left;$('jpn').textContent=eur(amt-left)+' €';ui();tone(900+Math.random()*500,.05,.07,'square');if(i%4===0)coins(10);await wait(ms)}
- shownWin=0;say('JACKPOT 100 €: pagati!');await wait(700);el.hidden=true;ui()}
+  $('jpq').textContent=eur(amt)+' €';$('jpn').textContent='0.00 €';el.hidden=false;ui();SFX.win(true);const steps=Math.ceil(amt/20),ms=6000/steps;
+ for(let i=0;i<steps;i++){const d=Math.min(20,left);left-=d;st.wn-=d;st.ac.pay+=d;shownWin=left;$('jpq').textContent=eur(left)+' €';$('jpn').textContent=eur(amt-left)+' €';ui();tone(900+Math.random()*500,.05,.07,'square');if(i%4===0)coins(10);await wait(ms)}
+ shownWin=0;st.wn=0;say('JACKPOT 100 €: pagati! Il resto dei punti resta al gioco.');await wait(700);el.hidden=true;ui()}
 function stopOrPayout(){clearTimeout(swT);shownWin=0;
- if(busy){if(spinning){anims.forEach(a=>{try{a.playbackRate=7}catch(e){}});say('STOP!')}return}
+ if(busy){if(spinning&&!spinFromWin){say('Lo STOP funziona solo quando giochi con i soldi vinti.');tone(300,.08,.08,'square');return}if(spinning){anims.forEach(a=>{try{a.playbackRate=7}catch(e){}});say('STOP!')}return}
  if(bal()<=0){say('Nessun credito da ritirare.');return}
  $('tkinfo').innerHTML=`Credito: <b>${eur(st.cr)} €</b><br>Soldi vinti: <b>${eur(st.wn)} €</b><br>Totale da ritirare: <b>${eur(bal())} €</b> `;$('tkm').hidden=false;$('tkok').focus();
 }
 $('tkno').onclick=()=>{$('tkm').hidden=true};
-$('tkok').onclick=()=>{const v=bal();st.ac.pay+=v;st.cr=0;st.wn=0;won=0;pts=0;lastWin=0;$('tkm').hidden=true;SFX.win(false);say(`Payout: ${eur(v)} € ritirati. Inserisci 2 € per giocare.`);ui()};
+$('tkok').onclick=async()=>{const v=bal();if(v<=0||busy){$('tkm').hidden=true;return}$('tkm').hidden=true;busy=true;won=0;pts=0;lastWin=0;shownWin=0;SFX.win(true);
+ const steps=Math.ceil(v/20),ms=Math.max(60,Math.min(6000/steps,200));let left=v;
+ for(let i=0;i<steps;i++){const d=Math.min(20,left);left-=d;const w=Math.min(st.wn,d);st.wn-=w;st.cr-=d-w;st.ac.pay+=d;say(`EROGAZIONE: ${eur(v-left)} € su ${eur(v)} €`);ui();tone(900+Math.random()*500,.05,.07,'square');if(i%4===0)coins(8);await wait(ms)}
+ st.cr=0;st.wn=0;busy=false;say(`Payout: ${eur(v)} € erogati. Inserisci 2 € per giocare.`);ui()};
 
 /* gallina che fa l'uovo (versione ironica, a cartoni animati) */
 const HENSVG=`<svg id="hen" viewBox="0 0 200 220" aria-hidden="true">
@@ -594,11 +625,11 @@ function eggGame(isSuper,stake,real,n,room=MAXWIN,custom=null){
   $('title').textContent=isSuper?'SUPERBONUS':'BONUS UOVA';
   $('mascot').innerHTML=HENSVG;
   nest.style.gridTemplateColumns=`repeat(${isSuper?3:n},auto)`;nest.style.setProperty('--eh',(isSuper?'138px':n<=3?'250px':n===4?'215px':'175px'));
-  const info=t=>$('einfo').textContent=`${t} Totale: ${total}${real?'':' (prova)'}`;
+  const info=t=>$('einfo').textContent=`${t} Totale: ${total*10}${real?'':' (prova)'}`;
   nest.innerHTML='';
   if(isSuper)SFX.siren();
   const nominal=v=>v==='D'?DIAMOND:Math.min(v*stake,MAXWIN);
-  const label=(b,v,val)=>{b.innerHTML=(v==='D'?DIAMONDSVG:EGGSVG(isSuper||v>=10?'gG':v>=2?'gS':'gW'))+`<b>${v==='D'?'100 €':val}</b>`;if(v==='D')b.classList.add('dia')};
+  const label=(b,v,val)=>{b.innerHTML=(v==='D'?DIAMONDSVG:EGGSVG(isSuper||v>=10?'gG':v>=2?'gS':'gW'))+`<b>${v==='D'?'100 €':val*10}</b>`;if(v==='D')b.classList.add('dia')};
   const finish=()=>{clearTimeout(tm);sc.hidden=true;done(total)};
   pool.forEach((v,i)=>{
    const b=document.createElement('button');b.className='egg';b.setAttribute('aria-label','Uovo '+(i+1));b.innerHTML=EGGSVG(isSuper?'gG':'gE');
@@ -608,7 +639,7 @@ function eggGame(isSuper,stake,real,n,room=MAXWIN,custom=null){
     if(real){st.wn+=val;st.ac.wins+=val;ui()}
     SFX.cluck();henGag();setTimeout(()=>v==='D'?SFX.diamond():SFX.win(isSuper||v>=10),1500);
     over=picks===picksMax||total>=room;
-    info((v==='D'?'UOVO DI DIAMANTE! ':'')+`+${val}! `+(isSuper&&!over?`Scelte rimaste: ${picksMax-picks}.`:'')+(total>=room?' Vincita massima raggiunta.':''));
+    info((v==='D'?'UOVO DI DIAMANTE! ':'')+`+${val*10}! `+(isSuper&&!over?`Scelte rimaste: ${picksMax-picks}.`:'')+(total>=room?' Vincita massima raggiunta.':''));
     if(over){
      [...nest.children].forEach((e,j)=>{if(!e.disabled){e.disabled=true;e.classList.add('rest');label(e,pool[j],nominal(pool[j]))}});
      info((real?'Finito!':'Fine della prova.')+' Torno ai rulli...');coins(isSuper?90:25);$('close').hidden=false;$('close').textContent='Continua';
@@ -643,23 +674,24 @@ const ICO={
  btn:'<svg viewBox="0 0 34 34"><rect x="3" y="9" width="28" height="16" rx="5" fill="#8a2be2" stroke="#fff" stroke-width="2"/></svg>',
  chart:'<svg viewBox="0 0 34 34"><path d="M4 28V6M4 28h26" stroke="#fff" stroke-width="2.5" fill="none"/><path d="M8 22l6-6 5 4 9-12" stroke="#2ee6d6" stroke-width="3" fill="none"/></svg>'};
 const head=(i,txt)=>`<div class="ihead">${ICO[i]}<span>${txt}</span></div>`;
-const MINI21=`<div class="m21"><div class="m21r"><span class="m21w">BANCO</span><b class="mc back" style="animation-delay:.1s"></b><b class="mc" style="animation-delay:.3s">K<s>♠</s></b><em>10</em></div><div class="m21r"><span class="m21w">TU</span><b class="mc red" style="animation-delay:.5s">A<s>♥</s></b><b class="mc" style="animation-delay:.7s">K<s>♣</s></b><em class="win">21</em></div><div class="m21b">21! PREMIO x2,5</div></div>`;
+const HEN21=c=>`<div class="hh ${c}" style="background-image:url(${IMG})"></div>`;
+const MINI21=`<div class="m21s" style="background-image:url(${IMG})"><div class="m21ban"><i>♠</i><i class="r">♥</i><span>GIOCO DEL 21</span><i>♦</i><i class="r">♣</i></div><div class="m21"><div class="dr" aria-hidden="true">${[['A','♠',0],['K','♥',1],['Q','♣',0],['J','♦',1],['10','♠',0],['7','♥',1],['A','♦',1],['K','♣',0],['9','♠',0],['Q','♥',1]].map((c,k)=>{const R=(a,b)=>Math.round(a+Math.random()*(b-a));return `<i class="dc${c[2]?' red':''}" style="left:${R(2,88)}%;top:${R(2,78)}%;--r:${R(-35,35)}deg;--dx:${R(-110,110)}px;--dy:${R(-80,80)}px;--dr:${R(0,1)?R(200,360):R(-360,-200)}deg;animation-duration:${R(4,8)}s;animation-delay:${-R(0,9)}s">${c[0]}<s>${c[1]}</s></i>`}).join('')}</div><div class="m21in"><div class="m21r"><span class="m21w">BANCO</span><b class="mc back" style="animation-delay:.1s"></b><b class="mc" style="animation-delay:.3s">K<s>♠</s></b><em>10</em></div><div class="m21r"><span class="m21w">TU</span><b class="mc red" style="animation-delay:.5s">A<s>♥</s></b><b class="mc" style="animation-delay:.7s">K<s>♣</s></b><em class="win">21</em></div><div class="m21b">21! PREMIO x2,5</div></div></div></div>`;
 const FILL=()=>`<div class="pfill"><div class="pe">${EGGSVG('gG')}${EGGSVG('gG')}${EGGSVG('gG')}</div><div class="pt">${imgs(7)}<span>3, 4 o 5 galline<br>= BONUS UOVA</span></div></div>`;
 function payGrid(){const B=[10,20,40];return `<div class="pgrid">`+[5,6,4,3,2,1,8,0].map(i=>`<div>${imgs(i).replace('<img','<img style="width:54px;height:50px"')}<div style="font-size:12px">${NAMES[i]}</div><table><tr><td></td>${B.map(x=>`<td style="opacity:.7">${x*10}</td>`).join('')}</tr>${[2,1,0].map(k=>`<tr><td>x${k+3}</td>${B.map(x=>`<td><b>${PAYS[i][k]*lb(x)}</b></td>`).join('')}</tr>`).join('')}</table></div>`).join('')+FILL()+'</div>'}
 const eggTile=(g,lab,sub)=>`<div>${EGGSVG(g)}<b>${lab}</b>${sub}</div>`;
 function pages(){return [
- ['Come si gioca','coin','#ff2e88','#2ee6d6',`<div class="icard step"><i>1</i><span>Premi <span class="kbd g">INSERISCI 2 €</span> per aggiungere il credito (massimo 2 € per volta): 1 € = 100 crediti.</span></div><div class="icard step"><i>2</i><span>Si gioca a <b>1 € a giro</b> (<span class="kbd">BET 100</span>). Con i soldi vinti puoi alzare a BET 200 (2 €) o BET 400 (4 €).</span></div><div class="icard step"><i>3</i><span>Premi <span class="kbd r">START</span> e guarda i rulli. Con <span class="kbd">STOP</span> li fermi subito.</span></div><div class="icard step"><i>4</i><span>Se hai credito e non tocchi nulla per <b>6 secondi</b>, <span class="kbd r">START</span> parte da solo.</span></div><p>Gioco di fortuna per adulti, solo con crediti virtuali: nessun denaro reale e nessun premio. La vincita massima per partita è di <b>100 €</b> (1000 crediti).</p><p>Con <span class="kbd">INFO</span> apri queste pagine, premilo ancora per scorrerle.</p>`],
+ ['Come si gioca','coin','#ff2e88','#2ee6d6',`<div class="icard step"><i>1</i><span>Premi <span class="kbd g">INSERISCI 2 €</span> per aggiungere il credito (2 € per volta, solo a credito finito): 1 € = 100 crediti.</span></div><div class="icard step"><i>2</i><span>Si gioca a <b>1 € a giro</b> (<span class="kbd">BET 100</span>). Con i soldi vinti puoi alzare a BET 200 (2 €) o BET 400 (4 €).</span></div><div class="icard step"><i>3</i><span>Premi <span class="kbd r">START</span> e guarda i rulli. Con <span class="kbd">STOP</span> li fermi subito.</span></div><div class="icard step"><i>4</i><span>Se hai credito e non tocchi nulla per <b>6 secondi</b>, <span class="kbd r">START</span> parte da solo.</span></div><p>Gioco di fortuna per adulti, solo con crediti virtuali: nessun denaro reale e nessun premio. La vincita massima per partita è di <b>100 €</b> (1000 crediti).</p><p>Con <span class="kbd">INFO</span> apri queste pagine, premilo ancora per scorrerle.</p>`],
  ['Linee di pagamento','reels','#00b8ff','#31c43a',`<div class="sec">Bet 100: 5 linee</div><div class="lgrid">${[0,1,2,3,4].map(lineSvg).join('')}</div><div class="sec">Bet 200 e Bet 400: si aggiungono altre 5 linee, in tutto 10</div><div class="lgrid">${[5,6,7,8,9].map(lineSvg).join('')}</div><p style="font-size:13px;opacity:.85">Ogni disegno mostra una linea: le caselle colorate sono quelle che contano.</p>`],
  ['Credito e vincite','coin','#ffd23f','#31c43a',`<div class="icard step"><i>1</i><span>Il tuo <b>credito</b> è quello che inserisci con <span class="kbd g">INSERISCI 2 €</span>. Giri sempre a <b>BET 100 = 1 €</b>.</span></div><div class="icard step"><i>2</i><span>Quando vinci, la vincita del giro compare in <b>Vincite</b> e poi passa nel totale <b>Punti</b>: sono i <b>soldi vinti</b>, tenuti a parte. Le giocate successive usano <b>prima i soldi vinti</b>.</span></div><div class="icard step"><i>3</i><span>Solo quando i soldi vinti sono finiti si torna a usare il credito residuo (display Coin).</span></div><div class="icard"><b>BET 200 e BET 400</b> (10 linee) si possono scegliere solo se hai abbastanza soldi vinti. Se non bastano più, il bet scende da solo.</div><p>Con <span class="kbd">STOP PAYOUT</span> ritiri credito e vincite insieme. Il menu <span class="kbd">TEST</span> mostra la contabilità, con password.</p>`],
  ['Come si vince','star','#ffd23f','#ff7a00',`<div class="icard">Tutte le vincite si pagano da sinistra a destra, dal primo rullo.</div><div class="icard">Servono 3, 4 o 5 simboli uguali di fila su una linea attiva.</div><div class="icard">Sulla stessa linea vale la combinazione più alta. Linee diverse si sommano.</div><div class="prow">${imgs(6)}<span>Il <b>lupo</b> è il jolly: sostituisce tutto tranne la gallina.</span></div><div class="prow">${imgs(7)}<span><b>Galline</b> con l'orecchino su tutti e 5 i rulli aprono il bonus uova.</span></div><div class="prow">${imgs(8)}<span>Il <b>pulcino punk</b> paga come gli altri simboli.</span></div><p>I simboli vincenti si animano e la linea viene disegnata sui rulli.</p>`],
  ['Pagamento','coin','#31c43a','#d9c83a',`<p>Premi per linea vincente, in crediti. Con BET 400 tutti i premi sono doppi.</p>`+payGrid()],
  ['Bonus uova','egg','#ff9d14','#ff2e88',`<p>Il bonus uova parte quando le galline compaiono su <b>tutti e 5 i rulli</b>. Vedi 5 uova, ne scegli <b>una</b> e vinci il premio nascosto.</p><div class="gal">${eggTile('gW','x1','Uovo bianco')}${eggTile('gS','x2 · x6','Uovo silver')}${eggTile('gG','x10 · x12','Uovo d\'oro')}</div>`],
- ['Superbonus','star','#9b4dff','#6fd8ff',`<p>Una volta ogni ciclo di <b>28000 giri</b>, in un giro a caso, parte il superbonus. Vedi 9 uova e ne scegli <b>3</b>.</p><div class="gal">${eggTile('gG','x5 → x25','8 uova d\'oro')}</div><div class="gal dia"><div>${DIAMONDSVG}<b>100 €</b>Uovo di diamante celeste: 1000 crediti diretti</div></div><p>Con "Prova il superbonus" sotto i rulli lo vedi senza spendere crediti.</p>`],
+ ['Superbonus','star','#9b4dff','#6fd8ff',`<p>Una volta ogni ciclo di <b>28000 giri</b>, in un giro a caso, parte il superbonus: lo annunciano <b>5 galline tutte sull'ultima fila</b>. Vedi 9 uova e ne scegli <b>3</b>.</p><div class="gal">${eggTile('gG','x5 → x25','8 uova d\'oro')}</div><div class="gal dia"><div>${DIAMONDSVG}<b>100 €</b>Uovo di diamante celeste: 1000 crediti diretti</div></div><p>Con "Prova il superbonus" sotto i rulli lo vedi senza spendere crediti.</p>`],
  ['Blocca i rulli','lock','#ffd23f','#ff2e88',`<p>Dopo un giro <b>senza vincita</b> compaiono i tasti <span class="kbd g">HOLD</span> sulla cornice, sotto i rulli. Per bloccare un rullo basta toccarlo in un punto qualsiasi.</p><div class="icard">Blocca fino a <b>3 rulli</b>: al giro dopo restano fermi e girano solo gli altri.</div><div class="icard">Il blocco vale <b>un solo giro</b> e non si può usare due volte di fila.</div><div class="icard">Con <b>due galline</b> o una <b>coppia</b> sulle linee, i rulli giusti si bloccano <b>da soli</b> per il giro dopo.</div><div class="icard">Il giro con i rulli bloccati costa la puntata normale.</div><p>Scegli quali rulli tenere: è la parte di strategia del gioco.</p>`],
- ['Gioco del 21','cards','#12a35a','#ffd23f',`<p>Dopo una vincita (sotto il massimo di 100 €) il tasto <span class="kbd">21</span> si accende: puoi rischiare il credito appena vinto. Senza vincita resta spento.</p>${MINI21}<div class="icard">Vince chi si avvicina a 21 senza superarlo. Il banco pesca fino a 17.</div><div class="icard">Vittoria: premio doppio. Pareggio: ti torna la posta. 21 con due carte: x2,5.</div><p>Finita la mano torni da solo ai rulli. Il premio non supera mai 100 €.</p>`],
- ['Tasti e payout','btn','#8a2be2','#ff2e88',`<div class="icard"><span class="kbd">STOP</span> ferma i rulli. <span class="kbd">PAYOUT</span> ritira i crediti, dopo una conferma.</div><div class="icard"><span class="kbd">BET</span> cambia puntata e linee (100, 200, 400). <span class="kbd">🔊</span> accende o spegne i suoni. <span class="kbd g">INSERISCI 2 €</span> aggiunge 200 crediti.</div><div class="icard"><span class="kbd">21</span> gioco del rischio. <span class="kbd r">START</span> avvia i rulli (parte da solo dopo 6 secondi). <span class="kbd">HOLD</span> blocca i rulli.</div><div class="icard">Se il credito non basta per il bet scelto, il gioco abbassa il bet da solo.</div>`],
- ['Payout teorico','chart','#2ee6d6','#31c43a',`<p>Il payout teorico è del <b>75%</b> sul lungo periodo, superbonus e jackpot compresi. È una media su moltissimi giri: nel singolo giro puoi vincere molto di più o di meno.</p><div class="icard">La vincita massima per ogni partita è <b>100 €</b> (1000 crediti), bonus compresi.</div><div class="icard">Il 21 e il blocco dei rulli sono scelte tue: possono cambiare il risultato rispetto alla media.</div><p>Gioco di fortuna con soli crediti virtuali.</p>`],
- ['Il gioco','star','#ff2e88','#ffd23f',`<div class="own-big">GAME84TECH</div><div class="icard">Gallina Ribelle è un gioco ideato e realizzato da <b>GAME84TECH</b> · <b>Giuseppe</b>.</div><div class="icard">Il gioco è di <b>proprietà di GAME84TECH</b>. Tutti i diritti riservati. © 2026 GAME84TECH.</div><p class="vm">GIOCO DI FORTUNA VM18 anni</p>`]
+ ['Gioco del 21','cards','#12a35a','#ffd23f',`<p>Quando hai dei <b>punti</b> (soldi vinti) il tasto <span class="kbd">21</span> si accende: scegli con − e + quanto rischiare. Senza punti resta spento.</p>${MINI21}<div class="icard">Vince chi si avvicina a 21 senza superarlo. Il banco pesca fino a 17.</div><div class="icard">Vittoria: premio doppio. Pareggio: ti torna la posta. 21 con due carte: x2,5.</div><p>Finita la mano torni da solo ai rulli. Il premio non supera mai 100 €.</p>`],
+ ['Tasti e payout','btn','#8a2be2','#ff2e88',`<div class="icard">Da tastiera: <span class="kbd">2</span> inserisce il credito, <span class="kbd">Spazio</span> avvia i rulli (e li ferma, solo se giochi con i soldi vinti).</div><div class="icard"><span class="kbd">STOP</span> ferma i rulli. <span class="kbd">PAYOUT</span> ritira i crediti, dopo una conferma.</div><div class="icard"><span class="kbd">BET</span> cambia puntata e linee (100, 200, 400). <span class="kbd">🔊</span> accende o spegne i suoni. <span class="kbd g">INSERISCI 2 €</span> aggiunge 200 crediti.</div><div class="icard"><span class="kbd">21</span> gioco del rischio. <span class="kbd r">START</span> avvia i rulli (parte da solo dopo 6 secondi). <span class="kbd">HOLD</span> blocca i rulli.</div><div class="icard">Se il credito non basta per il bet scelto, il gioco abbassa il bet da solo.</div>`],
+ ['Payout teorico','chart','#2ee6d6','#31c43a',`<p>Il payout teorico è del <b>75%</b> sul lungo periodo, superbonus e jackpot compresi. È una media su moltissimi giri: nel singolo giro puoi vincere molto di più o di meno.</p><div class="icard">La vincita massima per ogni partita è <b>100 €</b> (1000 crediti), bonus compresi. Quando i punti arrivano a 100 € il gioco li paga con il jackpot: i punti oltre i 100 € restano al gioco.</div><div class="icard">Il 21 e il blocco dei rulli sono scelte tue: possono cambiare il risultato rispetto alla media.</div><p>Gioco di fortuna con abilità: può provocare dipendenza. Solo crediti virtuali.</p>`],
+ ['Il gioco','star','#ff2e88','#ffd23f',`<div class="own-big">GAME84TECH</div><div class="icard">Gallina Ribelle è un gioco ideato e realizzato da <b>GAME84TECH</b> · <b>Giuseppe</b>.</div><div class="icard">Gioco vietato ai minori di <b>18 anni</b>. Si gioca solo con crediti virtuali, senza denaro reale.</div><div class="icard">Il gioco è di <b>proprietà di GAME84TECH</b>. Tutti i diritti riservati. © 2026 GAME84TECH.</div><p class="vm">GIOCO DI FORTUNA VM18 anni</p>`]
 ]}
 function showInfo(){const P=pages(),p=P[ipg];$('ipage').style.setProperty('--c1',p[2]);$('ipage').style.setProperty('--c2',p[3]);$('ipage').innerHTML='<div class="ifit">'+head(p[1],p[0])+p[4]+'</div>';$('dots').innerHTML=P.map((_,i)=>`<i class="${i===ipg?'on':''}"></i>`).join('');$('inext').textContent=ipg<P.length-1?`REGOLE ${ipg+2}/${P.length} ›`:'Ricomincia';$('infom').hidden=false;const bx=$('infom').firstElementChild,S=$('stage');bx.style.zoom=Math.min(S.clientWidth/960,S.clientHeight/720);fitPage($('ipage'))}
 function softClick(low){tone(70,.24,.42,'sine',0,42);tone(140,.12,.1,'triangle',0,70);if(!low){tone(62,.28,.34,'sine',.19,38);tone(124,.12,.08,'triangle',.19,62)}}
@@ -676,11 +708,12 @@ function bjBadges(){const p=total(bj.p);$('pt').textContent=p;$('pt').className=
 const CHIPCOL=['#d9102c','#1f6fff','#18a34a','#8a2be2','#111'];
 function bjChips(n){const k=Math.min(8,Math.max(1,Math.ceil(n/20)));$('bjchips').innerHTML=Array.from({length:k},(_,i)=>`<i class="chip" style="background:${CHIPCOL[i%5]};animation-delay:${i*.06}s"></i>`).join('')+`<span style="margin-left:8px">${n*10}</span>`}
 let bjPickV=0;
-function bjPickShow(){const mx=Math.min(lastWin,st.wn);bjPickV=Math.max(10,Math.min(mx,bjPickV));$('bjinfo').textContent=`Quanto rischi? Puntata: ${bjPickV*10} crediti (max ${mx*10})`;bjChips(bjPickV);$('bjmin').disabled=bjPickV<=10;$('bjplus').disabled=bjPickV>=mx}
+const bjMax=()=>Math.min(Math.floor(st.wn/10)*10,MAXWIN/2);
+function bjPickShow(){const mx=bjMax();bjPickV=Math.max(10,Math.min(mx,bjPickV));$('bjinfo').textContent=`Quanto rischi? Puntata: ${bjPickV*10} crediti (max ${mx*10})`;bjChips(bjPickV);$('bjmin').disabled=bjPickV<=10;$('bjplus').disabled=bjPickV>=mx}
 async function bjStart(){clearTimeout(swT);shownWin=0;
  if(busy)return;
- if(lastWin<=0){say('Il 21 si gioca solo con il credito vinto: vinci un giro e poi rischialo.');return}
- clearTimeout(bjTimer);bjPickV=Math.min(lastWin,st.wn);busy=true;ui();
+ if(st.wn<10){say('Il 21 si gioca con i punti vinti: vinci qualcosa e poi rischialo.');return}
+ clearTimeout(bjTimer);bjPickV=Math.min(bjMax(),lastWin>0?lastWin:100);busy=true;ui();
  $('dh').innerHTML=$('ph').innerHTML='';$('bjban').textContent='';$('bjban').className='banner';$('bjtable').classList.remove('shake');$('pt').textContent='0';$('dt').textContent='0';
  $('bjav').src=SYM[7];$('bjm').classList.add('pick');$('bjm').hidden=false;fitBj();$('bjx').disabled=false;$('hit').disabled=$('stand').disabled=true;bjPickShow();
 }
@@ -709,7 +742,7 @@ async function bjEnd(){
  const p=total(b.p),d=total(b.d),nat=b.p.length===2&&p===21&&!(b.d.length===2&&d===21);
  let pay=0,msg,cls;
  if(p>21){msg='SBALLATO!';cls='lose'}
- else if(nat){pay=Math.min(MAXWIN,Math.round(b.stake*2.5));msg=`21 NATURALE! +${pay*10}`;cls='win'}
+ else if(nat){pay=Math.min(MAXWIN,Math.ceil(b.stake*2.5/10)*10);msg=`21 NATURALE! +${pay*10}`;cls='win'}
  else if(d>21||p>d){pay=Math.min(MAXWIN,b.stake*2);msg=`HAI VINTO! +${pay*10}`;cls='win'}
  else if(p===d){pay=b.stake;msg='PAREGGIO';cls=''}
  else{msg='VINCE IL BANCO';cls='lose'}
@@ -717,9 +750,9 @@ async function bjEnd(){
  $('bjban').textContent=msg;$('bjban').className='banner '+cls;
  try{if(sound&&window.speechSynthesis){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(cls==='win'?'Il giocatore vince':(cls==='lose'?'Il banco vince':'Pareggio'));u.lang='it-IT';u.rate=1;const v=speechSynthesis.getVoices().find(x=>/^it/i.test(x.lang));if(v)u.voice=v;setTimeout(()=>speechSynthesis.speak(u),350)}}catch(e){}
  if(cls==='win'){SFX.win(pay>=b.stake*2.5);coins(40)}else if(cls==='lose'){SFX.lose();$('bjtable').classList.add('shake')}else SFX.pop();
- $('bjinfo').textContent=(lastWin?'Torno ai rulli: potrai rischiare ancora questa vincita con 21.':(pay?'La posta ti torna indietro. Torno ai rulli...':'Vincita persa. Torno ai rulli...'));
+ const more=st.wn>=10;$('bjinfo').textContent=more?(pay>b.stake?'Hai vinto! Preparo una nuova mano…':(pay?'La posta ti torna indietro. Nuova mano…':'Mano persa. Nuova mano…')):(pay?'La posta ti torna indietro. Torno ai rulli…':'Punti finiti. Torno ai rulli…');
  $('bjx').disabled=false;busy=false;ui();say(msg);
- clearTimeout(bjTimer);bjTimer=setTimeout(()=>{$('bjm').hidden=true},3800);
+ clearTimeout(bjTimer);bjTimer=setTimeout(async()=>{if(st.wn>=MAXWIN&&!$('bjm').hidden&&!busy){busy=true;$('bjm').hidden=true;try{await jackpotShow()}finally{busy=false;won=0;lastWin=0;ui()}}else if(st.wn>=10&&!$('bjm').hidden&&!busy)bjStart();else $('bjm').hidden=true},3200);
 }
 $('hit').onclick=()=>{if(bj.lock)return;const c=bj.deck.pop();bj.p.push(c);addCard($('ph'),c);bjBadges();if(total(bj.p)>=21)bjEnd()};
 $('stand').onclick=()=>{if(!bj.lock)bjEnd()};
@@ -752,7 +785,7 @@ ${sp}</svg>`}
 /* password, contabilità e salvaschermo */
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 const hashPw=s=>{let h=5381;for(const ch of s+'|gallina')h=((h<<5)+h+ch.charCodeAt(0))>>>0;return String(h)};
-const PWK='gallina-ribelle-pw',INSK='gallina-ribelle-inst',DEFPW='1984';
+const PWK='gallina-ribelle-pw',INSK='gallina-ribelle-inst',DEFPW='1001';
 let pwCb=null;
 function askPw(title,cb,cancelable=true){$('pwt').textContent=title;$('pw').value='';$('pwe').textContent='';$('pwno').hidden=!cancelable;pwCb=cb;$('pwm').hidden=false;setTimeout(()=>$('pw').focus(),60)}
 function pwSubmit(){if(hashPw($('pw').value)===(ls.get(PWK)||hashPw(DEFPW))){$('pwm').hidden=true;const f=pwCb;pwCb=null;if(f)f()}else{$('pwe').textContent='Password errata.';$('pw').value='';$('pw').animate([{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:220})}}
@@ -761,7 +794,7 @@ const mainEl=document.querySelector('main');
 if(ls.get(INSK)!=='1'){mainEl.inert=true;askPw('PROTEZIONE: il gioco non risulta installato su questo dispositivo. Inserisci la password.',()=>{ls.set(INSK,'1');mainEl.inert=false},false)}
 const E=c=>eur(c)+' €';
 function showAcct(){const a=st.ac,T=(h,rows)=>`<table class="acct"><tr class="h"><td colspan="2">${h}</td></tr>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>`;
- $('acbody').innerHTML=`<div class="acgrid"><div>${T('ENTRATE E USCITE',[['Inserito (entrate)',E(a.ins)],['Ritirato con payout (uscite)',E(a.pay)],['Saldo cassa (entrate − uscite)',E(a.ins-a.pay)]])}${T('SALDO ATTUALE',[['Credito inserito residuo',E(st.cr)],['Soldi vinti residui',E(st.wn)]])}</div><div>${T('GIOCO',[['Giri giocati',a.spins],['Puntate sui rulli',E(a.bets)],['Vincite rulli e bonus',E(a.wins)],['Payout reale rulli',a.bets?(a.wins/a.bets*100).toFixed(1)+' %':'—'],['Gioco 21: puntato',E(a.bjb)],['Gioco 21: vinto',E(a.bjw)]])}</div></div>`;
+ $('acbody').innerHTML=`<div class="acgrid"><div>${T('ENTRATE E USCITE',[['Inserito (entrate)',E(a.ins)],['Erogato (uscite: payout e jackpot)',E(a.pay)],['Saldo cassa (entrate − uscite)',E(a.ins-a.pay)]])}${T('SALDO ATTUALE',[['Credito inserito residuo',E(st.cr)],['Soldi vinti residui',E(st.wn)]])}</div><div>${T('GIOCO',[['Giri giocati',a.spins],['Puntate sui rulli',E(a.bets)],['Vincite rulli e bonus (anche rigiocate)',E(a.wins)],['Payout attuale (erogato/inserito)',a.ins?(a.pay/a.ins*100).toFixed(1)+' %':'—'],['Gioco 21: puntato',E(a.bjb)],['Gioco 21: vinto',E(a.bjw)]])}</div></div>`;
  $('acm').hidden=false;const S=$('stage');$('acm').firstElementChild.style.zoom=Math.min(S.clientWidth/960,S.clientHeight/720)}
 const openTest=()=>{if(busy)return;askPw('TEST: inserisci la password',showAcct)};
 $('testbtn2').onclick=openTest;
@@ -788,7 +821,11 @@ var autoT=0;const canAuto=()=>!svOn&&!busy&&bal()>=10&&$('infom').hidden&&$('acm
 function armAuto(){clearTimeout(autoT);if(canAuto())autoT=setTimeout(()=>{if(canAuto())spin()},6000)}
 function svReset(){armAuto();clearTimeout(svT);svT=setTimeout(()=>{if(!busy&&$('infom').hidden&&$('acm').hidden&&$('screen').hidden&&!document.querySelector('.modal:not([hidden])'))svStart();svReset()},SAVER_MS)}
 const SAVER_MS=25000;
-document.addEventListener('keydown',e=>{if(e.code!=='Space'||e.repeat||svOn||mainEl.inert)return;const a=document.activeElement;if(a&&/^(INPUT|BUTTON|TEXTAREA)$/.test(a.tagName))return;if(!$('infom').hidden||!$('acm').hidden||!$('screen').hidden||document.querySelector('.modal:not([hidden])'))return;e.preventDefault();if(busy)stopOrPayout();else spin()});
+function fsToggle(){try{const d=document;if(d.fullscreenElement){d.exitFullscreen()}else{const r=d.documentElement.requestFullscreen();if(r&&r.catch)r.catch(()=>{})}}catch(e){}}
+function goFs(){try{if(!document.fullscreenElement&&!window.__fs){window.__fs=1;const r=document.documentElement.requestFullscreen();const lk=()=>{try{screen.orientation&&screen.orientation.lock&&screen.orientation.lock('landscape').catch(()=>{})}catch(e){}};if(r&&r.then)r.then(lk).catch(()=>{});else lk()}}catch(e){}}
+['pointerdown','touchend','click','keydown'].forEach(n=>document.addEventListener(n,goFs,{once:true,passive:true}));
+document.addEventListener('keydown',e=>{if((e.key==='f'||e.key==='F')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA/.test((e.target&&e.target.tagName)||'')){fsToggle()}});
+document.addEventListener('keydown',e=>{const sp=e.code==='Space',two=e.code==='Digit2'||e.code==='Numpad2';if(!(sp||two)||e.repeat||svOn||mainEl.inert)return;const a=document.activeElement;if(a&&/^(INPUT|BUTTON|TEXTAREA)$/.test(a.tagName)&&!(two&&a.tagName==='BUTTON'))return;if(!$('infom').hidden||!$('acm').hidden||!$('screen').hidden||document.querySelector('.modal:not([hidden])'))return;e.preventDefault();if(two){insertCoin();return}if(busy)stopOrPayout();else spin()});
 ['pointerdown','keydown'].forEach(ev=>document.addEventListener(ev,e=>{if(svOn){svStop();svSw=Date.now();e.stopPropagation();e.preventDefault()}svReset()},true));
 document.addEventListener('click',e=>{if(Date.now()-svSw<700){e.stopPropagation();e.preventDefault()}},true);
 svReset();
@@ -796,8 +833,9 @@ const VON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7
 const VOFF='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="#ffe46b"/><path d="M15 9l6 6M21 9l-6 6" stroke="#ff5a4d" stroke-width="2.500" stroke-linecap="round"/></svg>';
 const volIcon=()=>document.querySelectorAll('[data-act=vol]').forEach(b=>{b.innerHTML=sound?VON:VOFF;b.setAttribute('aria-label',sound?'Suono acceso':'Suono spento')});
 /* comandi */
-const ACT={stop:stopOrPayout,info:infoBtn,bj:bjStart,coin:insertCoin,bet:nextBet,spin,vol:()=>$('snd').click(),test:openTest};
-document.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>ACT[b.dataset.act]());
+function unlockAll(){if(busy){say('Aspetta la fine del giro per sbloccare i rulli.');return}if(!held.some(Boolean)){say('Nessun rullo bloccato.');tone(300,.08,.08,'square');return}held=[0,0,0,0,0];autoH=false;tone(600,.08,.1,'square');say('Rulli sbloccati.');ui()}
+const ACT={unlock:unlockAll,stop:stopOrPayout,info:infoBtn,bj:bjStart,coin:insertCoin,bet:nextBet,spin,vol:()=>$('snd').click(),test:openTest};
+document.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>{if(!$('bjm').hidden)return;ACT[b.dataset.act]()});
 $('demo').onclick=async()=>{if(busy)return;busy=true;ui();await eggGame(true,bet,false,9);busy=false;say('');ui()};
 $('snd').onclick=()=>{sound=!sound;$('snd').textContent='Suono: '+(sound?'acceso':'spento');volIcon();if(sound)SFX.coin();else if(ac)ac.suspend()};
 $('art').src=IMG;volIcon();
